@@ -150,8 +150,8 @@ caption{caption-side:bottom;text-align:left;font-size:.78rem;color:var(--muted);
 .calc h3{font-size:1.2rem;font-weight:800;margin:0 0 4px !important}
 .calc p{font-size:.88rem;color:var(--muted);margin-bottom:14px !important}
 .calc-row{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-bottom:14px}
-.calc label{display:flex;flex-direction:column;gap:4px;font-size:.8rem;font-weight:700}
-.calc select,.calc input{font:inherit;font-size:1rem;padding:10px 12px;border:1px solid #aaa;border-radius:8px;background:#fff}
+.calc label{min-width:0;display:flex;flex-direction:column;gap:4px;font-size:.8rem;font-weight:700}
+.calc select,.calc input{min-width:0;width:100%;font:inherit;font-size:1rem;padding:10px 12px;border:1px solid #aaa;border-radius:8px;background:#fff}
 .calc-out{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
 .calc-out div{background:var(--bg);border-radius:10px;padding:12px 14px}
 .calc-out span{display:block;font-size:.76rem;color:var(--muted)}
@@ -251,6 +251,12 @@ caption{caption-side:bottom;text-align:left;font-size:.78rem;color:var(--muted);
   .calc-row,.calc-out{grid-template-columns:1fr}
   .mobile-cta{display:block;position:fixed;left:10px;right:10px;bottom:10px;z-index:60}
   .mobile-cta a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:100px;background:var(--buy);border:1px solid var(--buy-b);color:var(--ink);text-decoration:none;font-weight:800;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+}
+
+@media (max-width:430px){
+  .promo{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 12px}
+  .promo span+span::before{content:none}
+  main,.site-footer{overflow-wrap:anywhere}
 }
 :root{--red:#8b5cf6;--deal:#7c3aed;--navy:#2e1065;--navy2:#4c1d95;--buy:#fde68a;--buy-h:#fcd34d;--buy-b:#fcd34d}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Loungewear som gave: idéer, priser og størrelser","description":"Loungewear som gave: 6 idéer fra 119 kr. til 318 kr. med samlet pris, råd om størrelse og farve, og hvornår der er fri fragt på julegaverne fra 500 kr.","url":"https://loungewear.dk/loungewear-gave","inLanguage":"da","datePublished":"2026-09-22","dateModified":"2026-10-16","image":"https://loungewear.dk/og-image.png","author":{"@type":"Organization","name":"loungewear.dk","url":"https://loungewear.dk/","logo":"https://loungewear.dk/logo.png"},"publisher":{"@type":"Organization","name":"loungewear.dk","url":"https://loungewear.dk/","logo":"https://loungewear.dk/logo.png"},"mainEntityOfPage":"https://loungewear.dk/loungewear-gave"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hvilken størrelse skal jeg købe, når loungewear er en gave?","acceptedAnswer":{"@type":"Answer","text":"Kig på det tøj, personen bruger i forvejen, og vælg samme størrelse eller en større. Loungewear må gerne sidde løst, så en for stor hættetrøje bliver brugt, mens en for lille ofte ender i skabet. Hættetrøje, sweatshirt, sweatpants og hættetrøje med lynlås fås i XS til XXXL hos Marmalade Co."}},{"@type":"Question","name":"Hvilken farve er sikrest som gave?","acceptedAnswer":{"@type":"Answer","text":"Neutrale farver som grå, sort og mørkeblå passer til det meste og til de fleste. Sweatpants fås i 4 farver, så det er lettest at vælge dem neutrale og lade overdelen være den farve, der skiller sig ud. Hættetrøjen fås i 9 farver, sweatshirten i 10 og hættetrøjen med lynlås i 7."}},{"@type":"Question","name":"Hvad koster et loungewear-sæt som gave?","acceptedAnswer":{"@type":"Answer","text":"Hos Marmalade Co. koster sweatshirt og sweatpants 238 kr. tilsammen, hættetrøje og sweatpants 268 kr., og hættetrøje med lynlås og sweatpants 318 kr. Læg en T-shirt til 49 kr. i pakken, så kan sættet også bruges, når det er varmt. Fragten til pakkeshop er 39 kr., fri fragt til pakkeshop fra 500 kr."}},{"@type":"Question","name":"Hvor hurtigt kommer gaven frem?","acceptedAnswer":{"@type":"Answer","text":"Bestiller du før kl. 15 på en hverdag, sender Marmalade Co. pakken samme dag, og den er normalt fremme på 1-2 hverdage med GLS eller DAO. Til jul er det klogt at bestille i god tid, fordi fragtfirmaerne har travlt i december, og leveringen kan tage længere tid end normalt."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Forside","item":"https://loungewear.dk/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://loungewear.dk/guides"},{"@type":"ListItem","position":3,"name":"Loungewear som gave: 6 idéer med pris","item":"https://loungewear.dk/loungewear-gave"}]}</script>
